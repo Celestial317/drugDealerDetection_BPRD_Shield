@@ -1,4 +1,5 @@
 # NarcoLink AI - Drug Slang Detection System
+## Created by: Soumya Sourav Das, Sudhanshu Shekhar, and Devyanshi Bansal for Shield1.0 Hackathon organised by CDTI, Jaipur under BPRD, Govt of India
 
 ## 🚀 Quick Start Guide
 
@@ -106,3 +107,4 @@ V_word - V_word_property + V_drug_property ≈ V_drug
 python cleanup_codebase.py
 ```
 Removes obsolete files from previous implementations.
+
